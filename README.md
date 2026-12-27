@@ -31,7 +31,7 @@ Los analistas del mercado laboral necesitan responder preguntas como:
 
 Este proyecto analiza un **almacén de datos (data warehouse)** construido usando un diseño de esquema en estrella (star schema). La estructura del almacén consiste en:
 
-![Esquema del Data Warehouse](diseño.jpeg)
+![Esquema del Data Warehouse](data_Warehouse.png)
 
 - **Tabla de Hechos (Fact Table):** `job_postings_fact` - Tabla central que contiene los detalles de las ofertas de empleo (títulos de trabajo, ubicaciones, salarios, fechas, etc.)
 - **Tablas de Dimensiones (Dimension Tables):** 
