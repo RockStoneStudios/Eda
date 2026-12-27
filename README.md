@@ -15,9 +15,9 @@ Un proyecto de SQL que analiza el mercado laboral de ingenieros de datos utiliza
 
 Si solo tienes un minuto, revisa estos:
 
-1. [`01_top_demanded_skills.sql`](./01_top_demanded_skills.sql) – análisis de demanda con joins de múltiples tablas  
-2. [`02_top_paying_skills.sql`](./02_top_paying_skills.sql) – análisis salarial con agregaciones  
-3. [`03_optimal_skills.sql`](./03_optimal_skills.sql) – consulta de optimización combinada de demanda/salario  
+1. [`01_top_demanded_skills.sql`](1_EDA/01_top_demanded_skills.sql) – análisis de demanda con joins de múltiples tablas  
+2. [`02_top_paying_skills.sql`](1_EDA/02_top_paying_skills.sql) – análisis salarial con agregaciones  
+3. [`03_optimal_skills.sql`](1_EDA/03_optimal_skills.sql) – consulta de optimización combinada de demanda/salario  
 
 ---
 
@@ -31,7 +31,7 @@ Los analistas del mercado laboral necesitan responder preguntas como:
 
 Este proyecto analiza un **almacén de datos (data warehouse)** construido usando un diseño de esquema en estrella (star schema). La estructura del almacén consiste en:
 
-![Esquema del Data Warehouse](diseño.jpeg)
+![Esquema del Data Warehouse](data_Warehouse.png)
 
 - **Tabla de Hechos (Fact Table):** `job_postings_fact` - Tabla central que contiene los detalles de las ofertas de empleo (títulos de trabajo, ubicaciones, salarios, fechas, etc.)
 - **Tablas de Dimensiones (Dimension Tables):** 
@@ -56,8 +56,13 @@ Al consultar estas tablas interconectadas, extraje ideas sobre la demanda de hab
 ## 📂 Estructura del Repositorio
 
 ```text
-1_EDA/
-├── 01_top_demanded_skills.sql    # Consulta de análisis de demanda
-├── 02_top_paying_skills.sql      # Consulta de análisis salarial
-├── 03_optimal_skills.sql         # Optimización combinada de demanda/salario
-└── README.md                     # Estás aquí
+Eda/
+├── 1_EDA/
+│   ├── 01_top_demanded_skills.sql    # Consulta de análisis de demanda
+│   ├── 02_top_paying_skills.sql      # Consulta de análisis salarial
+│   └── 03_optimal_skills.sql         # Optimización combinada de demanda/salario
+├── Lessons/
+├── README.md                         # Estás aquí
+├── data_Warehouse.png
+├── diseño.jpeg
+└── jobs.duckdb
