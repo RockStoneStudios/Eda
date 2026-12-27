@@ -15,9 +15,9 @@ Un proyecto de SQL que analiza el mercado laboral de ingenieros de datos utiliza
 
 Si solo tienes un minuto, revisa estos:
 
-1. [`01_top_demanded_skills.sql`](./01_top_demanded_skills.sql) – análisis de demanda con joins de múltiples tablas  
-2. [`02_top_paying_skills.sql`](./02_top_paying_skills.sql) – análisis salarial con agregaciones  
-3. [`03_optimal_skills.sql`](./03_optimal_skills.sql) – consulta de optimización combinada de demanda/salario  
+1. [`01_top_demanded_skills.sql`](01_top_demanded_skills.sql) – análisis de demanda con joins de múltiples tablas  
+2. [`02_top_paying_skills.sql`](02_top_paying_skills.sql) – análisis salarial con agregaciones  
+3. [`03_optimal_skills.sql`](03_optimal_skills.sql) – consulta de optimización combinada de demanda/salario  
 
 ---
 
